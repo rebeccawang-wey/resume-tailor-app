@@ -1,0 +1,526 @@
+{
+  "header": {
+    "name": "Alex Morgan",
+    "contacts": [
+      {
+        "label": "Location",
+        "value": "Chicago, IL"
+      },
+      {
+        "label": "Phone",
+        "value": "(555) 010-0199",
+        "url": "tel:+15550100199"
+      },
+      {
+        "label": "Email",
+        "value": "alex.morgan@example.com",
+        "url": "mailto:alex.morgan@example.com"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "pBbUAB3mR9",
+      "title": "Profile",
+      "kind": "paragraph",
+      "entries": [],
+      "points": [
+        {
+          "id": "1RPQiVN9cN",
+          "label": "Who I am",
+          "variants": [
+            {
+              "id": "FCxrWzmLWk",
+              "text": "Third-year Statistics and Economics student at Lakeshore University (3.8/4.0 GPA) who enjoys turning messy data into clear answers.",
+              "tags": [
+                "intro"
+              ],
+              "createdAt": "2026-12-07T23:19:24.149Z",
+              "updatedAt": "2026-12-07T23:19:24.149Z"
+            },
+            {
+              "id": "lBlb3XPnb5",
+              "text": "Statistics and Economics student (3.8/4.0 GPA) with hands-on experience in Python, SQL and regression modelling.",
+              "tags": [
+                "intro",
+                "technical"
+              ],
+              "createdAt": "2026-12-07T23:19:24.149Z",
+              "updatedAt": "2026-12-07T23:19:24.149Z"
+            }
+          ]
+        },
+        {
+          "id": "S_slqhCCjH",
+          "label": "Analysis cycle",
+          "variants": [
+            {
+              "id": "THduoQX3yo",
+              "text": "Experienced across the analysis cycle: collecting and cleaning data, building and testing models, and explaining results to non-technical audiences.",
+              "tags": [
+                "analysis",
+                "communication"
+              ],
+              "createdAt": "2026-12-07T23:19:24.149Z",
+              "updatedAt": "2026-12-07T23:19:24.149Z"
+            }
+          ]
+        },
+        {
+          "id": "pNAtZTtz1s",
+          "label": "Interests",
+          "variants": [
+            {
+              "id": "PrU0u5ij6U",
+              "text": "Interested in risk management and data-driven decision making in financial services.",
+              "tags": [
+                "risk-management",
+                "finance"
+              ],
+              "createdAt": "2026-12-07T23:19:24.149Z",
+              "updatedAt": "2026-12-07T23:19:24.149Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iujnZENTHE",
+      "title": "Education",
+      "kind": "entries",
+      "entryLayout": "education",
+      "entries": [
+        {
+          "id": "1zdp2e4S9u",
+          "org": "Lakeshore University",
+          "title": "B.Sc. Statistics and Economics",
+          "location": "Chicago, IL",
+          "dateLabel": "Expected May 2028",
+          "points": [
+            {
+              "id": "1UXMpNYiEO",
+              "label": "GPA & Dean's List",
+              "variants": [
+                {
+                  "id": "68-yRAek20",
+                  "text": "**GPA:** 3.8/4.0; Dean's List, 2025 and 2026.",
+                  "tags": [
+                    "gpa",
+                    "awards"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                }
+              ]
+            },
+            {
+              "id": "BxnIdC0_58",
+              "label": "Relevant coursework",
+              "variants": [
+                {
+                  "id": "A2hnpO9TlO",
+                  "text": "**Relevant coursework:** Probability, Mathematical Statistics, Linear Regression, Econometrics, Financial Markets, Introduction to Programming (Python), Linear Algebra.",
+                  "tags": [
+                    "coursework",
+                    "quant",
+                    "statistics"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                }
+              ]
+            },
+            {
+              "id": "m75P0_9s1d",
+              "label": "In-progress courses",
+              "variants": [
+                {
+                  "id": "dOOpnwqH57",
+                  "text": "**In progress (Fall 2026):** Time Series Analysis, Machine Learning, Corporate Finance.",
+                  "tags": [
+                    "coursework",
+                    "machine-learning"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "points": []
+    },
+    {
+      "id": "kjxAfYsu_-",
+      "title": "Research & Data Projects",
+      "kind": "entries",
+      "entryLayout": "project",
+      "entries": [
+        {
+          "id": "BX8oxl9ill",
+          "org": "Portfolio Risk Dashboard",
+          "title": "Personal project",
+          "dateLabel": "Ongoing",
+          "subtitle": "Python, SQL, DuckDB",
+          "points": [
+            {
+              "id": "GtsNjZv0nt",
+              "label": "DuckDB database",
+              "variants": [
+                {
+                  "id": "Hc1kVJe5cw",
+                  "text": "Built a DuckDB database of about 25,000 daily prices for eight ETFs (2010 to present) with automated loading and data-quality checks.",
+                  "tags": [
+                    "sql",
+                    "data-engineering",
+                    "data-quality"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                }
+              ]
+            },
+            {
+              "id": "a4X66Dqwyr",
+              "label": "VaR / ES estimators",
+              "variants": [
+                {
+                  "id": "edeV9EJlhM",
+                  "text": "Implemented historical, parametric and GARCH-based Value-at-Risk and expected-shortfall estimators in Python and SQL, checked with Kupiec coverage backtests.",
+                  "tags": [
+                    "risk",
+                    "python",
+                    "sql",
+                    "quant"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                }
+              ]
+            },
+            {
+              "id": "JTncoxIjoQ",
+              "label": "Stress-period analysis",
+              "variants": [
+                {
+                  "id": "6I7sYIufdv",
+                  "text": "Comparing model accuracy across calm and stressed markets (2008, 2020, 2022) and summarizing the results in a short report.",
+                  "tags": [
+                    "risk",
+                    "research",
+                    "writing"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "R9DSh1SVJq",
+          "org": "House Price Regression Study",
+          "title": "Applied Regression (course project)",
+          "start": "2026-04",
+          "subtitle": "R",
+          "points": [
+            {
+              "id": "UPE3cwUIha",
+              "label": "Regression models",
+              "variants": [
+                {
+                  "id": "55J8Y76yb7",
+                  "text": "Built multiple regression models of house prices on 2,900 sales, checking assumptions and comparing specifications with cross-validation.",
+                  "tags": [
+                    "regression",
+                    "r",
+                    "statistics"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                },
+                {
+                  "id": "OdxXLcxFR4",
+                  "text": "Modelled house prices for 2,900 sales with multiple regression in **R**, validating assumptions and choosing the final model by cross-validation.",
+                  "tags": [
+                    "regression",
+                    "r",
+                    "statistics",
+                    "quant"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                }
+              ]
+            },
+            {
+              "id": "XZ14rfXHtI",
+              "label": "Written report",
+              "variants": [
+                {
+                  "id": "CGY850njDi",
+                  "text": "Wrote a 10-page report explaining the results and their limitations for non-technical readers.",
+                  "tags": [
+                    "writing",
+                    "communication"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "YMIhY950bF",
+          "org": "Customer Churn Analysis",
+          "title": "Statistics Club case competition",
+          "start": "2025-11",
+          "subtitle": "Python, Tableau",
+          "points": [
+            {
+              "id": "lMpYBHGg6U",
+              "label": "Churn model",
+              "variants": [
+                {
+                  "id": "bMCmvs-bza",
+                  "text": "Built a logistic regression model to predict customer churn and presented the findings to a panel of judges, placing 2nd of 18 teams.",
+                  "tags": [
+                    "python",
+                    "classification",
+                    "presentation"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "points": []
+    },
+    {
+      "id": "8Wjkab8tW_",
+      "title": "Experience & Leadership",
+      "kind": "entries",
+      "entryLayout": "role",
+      "entries": [
+        {
+          "id": "jvuCgHo6jY",
+          "org": "Northwind Analytics",
+          "title": "Data Analyst Intern",
+          "start": "2026-05",
+          "end": "2026-08",
+          "points": [
+            {
+              "id": "Qe5rupZtF3",
+              "label": "Report automation",
+              "variants": [
+                {
+                  "id": "M4mWlqdGEr",
+                  "text": "Automated a weekly sales report in Python and SQL, cutting preparation time from 4 hours to 30 minutes.",
+                  "tags": [
+                    "python",
+                    "sql",
+                    "automation"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                },
+                {
+                  "id": "XvD6KIPpca",
+                  "text": "Replaced a manual weekly sales report with an automated **Python** pipeline, saving the team about 3.5 hours a week.",
+                  "tags": [
+                    "python",
+                    "automation",
+                    "client-facing"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                }
+              ]
+            },
+            {
+              "id": "EPSfVRxuGX",
+              "label": "Retention analysis",
+              "variants": [
+                {
+                  "id": "fOIwNs-KTS",
+                  "text": "Analyzed retention data for 12,000 customer accounts and presented three recommendations to the marketing team.",
+                  "tags": [
+                    "analysis",
+                    "communication",
+                    "client-facing"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zUKIwoaGbX",
+          "org": "Lakeshore University",
+          "title": "Teaching Assistant, Introductory Statistics",
+          "start": "2025-09",
+          "end": "present",
+          "points": [
+            {
+              "id": "1jC0rGXeUP",
+              "label": "Tutorials and grading",
+              "variants": [
+                {
+                  "id": "ebK_N9MDSF",
+                  "text": "Run weekly tutorials for 40 students and grade assignments under tight turnaround times.",
+                  "tags": [
+                    "teaching",
+                    "attention-to-detail"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                },
+                {
+                  "id": "bN-TzZS_Hf",
+                  "text": "Explain statistical concepts to 40 first-year students in weekly tutorials and hold office hours before each exam.",
+                  "tags": [
+                    "teaching",
+                    "communication"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "-ENfXBuHUs",
+          "org": "Student Investment Club",
+          "title": "Treasurer",
+          "start": "2025-04",
+          "end": "present",
+          "points": [
+            {
+              "id": "-gJuk13DQV",
+              "label": "Budget management",
+              "variants": [
+                {
+                  "id": "m8lTiEnruw",
+                  "text": "Manage a $15,000 annual budget, track expenses and present monthly budget-to-actual reports to the executive team.",
+                  "tags": [
+                    "leadership",
+                    "budgeting",
+                    "finance"
+                  ],
+                  "createdAt": "2026-12-07T23:19:24.149Z",
+                  "updatedAt": "2026-12-07T23:19:24.149Z"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "points": []
+    },
+    {
+      "id": "7TU87eSoLJ",
+      "title": "Skills",
+      "kind": "skills",
+      "entries": [],
+      "points": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "dlFYZ0T0xZ",
+      "label": "Data & analysis",
+      "items": [
+        {
+          "id": "FrcvZIQyXn",
+          "text": "Python (pandas)",
+          "tags": []
+        },
+        {
+          "id": "NhvEq0bF4v",
+          "text": "R",
+          "tags": []
+        },
+        {
+          "id": "w14n-Wns75",
+          "text": "SQL",
+          "tags": []
+        },
+        {
+          "id": "K8W7on49oP",
+          "text": "Excel (PivotTables, XLOOKUP)",
+          "tags": []
+        },
+        {
+          "id": "rmtHPBGAMD",
+          "text": "regression",
+          "tags": []
+        },
+        {
+          "id": "WticGcsPKF",
+          "text": "hypothesis testing",
+          "tags": []
+        },
+        {
+          "id": "qRKlJcoU8e",
+          "text": "data visualization",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "z1NrEYfoY-",
+      "label": "Tools",
+      "items": [
+        {
+          "id": "40OdzNS2rB",
+          "text": "Tableau",
+          "tags": []
+        },
+        {
+          "id": "wKAZInJukA",
+          "text": "Power BI",
+          "tags": []
+        },
+        {
+          "id": "A62olP_OCB",
+          "text": "Bloomberg",
+          "tags": []
+        },
+        {
+          "id": "gvLkSLUF9Y",
+          "text": "Git",
+          "tags": []
+        },
+        {
+          "id": "rZz7ioXPTa",
+          "text": "DuckDB",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "BCa890LvIO",
+      "label": "Languages",
+      "items": [
+        {
+          "id": "yeqBMA6p34",
+          "text": "English",
+          "tags": []
+        },
+        {
+          "id": "vvnge5MYE0",
+          "text": "Spanish (conversational)",
+          "tags": []
+        }
+      ]
+    }
+  ]
+}

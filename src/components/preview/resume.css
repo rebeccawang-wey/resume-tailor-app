@@ -1,0 +1,136 @@
+/* Resume template styles. Uses physical units (pt, in) only, so the screen preview
+   and the printed PDF lay out identically. Style settings arrive as CSS variables. */
+
+.resume {
+  --font: "Carlito", Calibri, sans-serif;
+  --size: 9.5pt;
+  --lh: 1.22;
+  --margin: 0.6in;
+  --page-w: 8.5in;
+  --page-h: 11in;
+  /* The original resume sits its name higher than the side/bottom margins. */
+  --top-trim: 0.15in;
+
+  box-sizing: border-box;
+  width: var(--page-w);
+  padding: max(0in, calc(var(--margin) - var(--top-trim))) var(--margin) var(--margin);
+  /* Repeat the padding on every printed page if content overflows. */
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  font-family: var(--font);
+  font-size: var(--size);
+  line-height: var(--lh);
+  color: #000;
+  background: #fff;
+  font-kerning: normal;
+  -webkit-font-smoothing: antialiased;
+}
+.resume *,
+.resume *::before {
+  box-sizing: border-box;
+}
+.resume a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.resume .r-name {
+  margin: 0;
+  text-align: center;
+  font-size: calc(var(--size) * 2);
+  font-weight: 700;
+  line-height: 1.15;
+}
+.resume .r-contacts {
+  margin: 0.013in 0 0;
+  text-align: center;
+}
+.resume .r-sep {
+  padding: 0 0.5em;
+}
+
+.resume .r-section {
+  margin-top: calc(var(--size) * 0.556);
+}
+.resume .r-heading {
+  margin: 0 0 calc(var(--size) * 0.253);
+  padding-bottom: 0.018in;
+  border-bottom: 0.75pt solid #000;
+  font-size: calc(var(--size) * 1.16);
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.resume .r-paragraph {
+  margin: 0;
+  text-align: justify;
+}
+
+.resume .r-entry + .r-entry {
+  margin-top: calc(var(--size) * 0.3);
+}
+.resume .r-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+}
+.resume .r-row > .r-right {
+  flex: none;
+  white-space: nowrap;
+  text-align: right;
+}
+.resume .r-bold {
+  font-weight: 700;
+}
+.resume .r-italic {
+  font-style: italic;
+}
+
+.resume .r-bullets {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* Bullets stay in normal flow (no positioning) so the PDF's text order matches reading
+   order, which applicant tracking systems rely on. */
+.resume .r-bullets > li {
+  padding-left: 0.22in;
+}
+.resume .r-bullets > li::before {
+  content: "\2022";
+  display: inline-block;
+  box-sizing: border-box;
+  width: 0.22in;
+  margin-left: -0.22in;
+  padding-left: 0.075in;
+}
+.resume .r-bullets b {
+  font-weight: 700;
+}
+
+.resume .r-skills {
+  margin: 0;
+}
+.resume .r-skills > p {
+  margin: 0;
+}
+
+/* ---- printing: only the dedicated print copy is printed ---- */
+#print-root {
+  display: none;
+}
+@media print {
+  html,
+  body {
+    height: auto !important;
+    margin: 0 !important;
+    background: #fff !important;
+  }
+  #root {
+    display: none !important;
+  }
+  #print-root {
+    display: block;
+  }
+}

@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  background: #fafafa;
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+/* Preview only: bullets, sentences and entry headings are clickable (jump to the editor). */
+.preview-interactive [data-point-id],
+.preview-interactive [data-entry-id] {
+  cursor: pointer;
+  border-radius: 2px;
+}
+.preview-interactive [data-point-id]:hover,
+.preview-interactive [data-entry-id]:hover {
+  background: rgb(250 204 21 / 0.18);
+}

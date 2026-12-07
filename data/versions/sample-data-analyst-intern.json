@@ -1,0 +1,194 @@
+{
+  "id": "sample-data-analyst-intern",
+  "name": "Sample – Data Analyst Intern",
+  "company": "Example Corp",
+  "role": "Data Analyst Intern",
+  "status": "draft",
+  "createdAt": "2026-12-07T23:19:24.149Z",
+  "updatedAt": "2026-12-07T23:19:24.149Z",
+  "layout": {
+    "sectionOrder": [
+      "pBbUAB3mR9",
+      "iujnZENTHE",
+      "kjxAfYsu_-",
+      "8Wjkab8tW_",
+      "7TU87eSoLJ"
+    ]
+  },
+  "entries": [
+    {
+      "entryId": "1zdp2e4S9u",
+      "included": true,
+      "order": 0,
+      "points": [
+        {
+          "pointId": "1UXMpNYiEO",
+          "variantId": "68-yRAek20",
+          "order": 0
+        },
+        {
+          "pointId": "BxnIdC0_58",
+          "variantId": "A2hnpO9TlO",
+          "order": 1
+        },
+        {
+          "pointId": "m75P0_9s1d",
+          "variantId": "dOOpnwqH57",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "entryId": "BX8oxl9ill",
+      "included": true,
+      "order": 1,
+      "points": [
+        {
+          "pointId": "GtsNjZv0nt",
+          "variantId": "Hc1kVJe5cw",
+          "order": 0
+        },
+        {
+          "pointId": "a4X66Dqwyr",
+          "variantId": "edeV9EJlhM",
+          "order": 1
+        },
+        {
+          "pointId": "JTncoxIjoQ",
+          "variantId": "6I7sYIufdv",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "entryId": "R9DSh1SVJq",
+      "included": true,
+      "order": 2,
+      "points": [
+        {
+          "pointId": "UPE3cwUIha",
+          "variantId": "55J8Y76yb7",
+          "order": 0
+        },
+        {
+          "pointId": "XZ14rfXHtI",
+          "variantId": "CGY850njDi",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "entryId": "YMIhY950bF",
+      "included": true,
+      "order": 3,
+      "points": [
+        {
+          "pointId": "lMpYBHGg6U",
+          "variantId": "bMCmvs-bza",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "entryId": "jvuCgHo6jY",
+      "included": true,
+      "order": 4,
+      "points": [
+        {
+          "pointId": "Qe5rupZtF3",
+          "variantId": "M4mWlqdGEr",
+          "order": 0
+        },
+        {
+          "pointId": "EPSfVRxuGX",
+          "variantId": "fOIwNs-KTS",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "entryId": "zUKIwoaGbX",
+      "included": true,
+      "order": 5,
+      "points": [
+        {
+          "pointId": "1jC0rGXeUP",
+          "variantId": "ebK_N9MDSF",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "entryId": "-ENfXBuHUs",
+      "included": true,
+      "order": 6,
+      "points": [
+        {
+          "pointId": "-gJuk13DQV",
+          "variantId": "m8lTiEnruw",
+          "order": 0
+        }
+      ]
+    }
+  ],
+  "paragraphs": [
+    {
+      "sectionId": "pBbUAB3mR9",
+      "points": [
+        {
+          "pointId": "1RPQiVN9cN",
+          "variantId": "FCxrWzmLWk",
+          "order": 0
+        },
+        {
+          "pointId": "S_slqhCCjH",
+          "variantId": "THduoQX3yo",
+          "order": 1
+        },
+        {
+          "pointId": "pNAtZTtz1s",
+          "variantId": "PrU0u5ij6U",
+          "order": 2
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "groupId": "dlFYZ0T0xZ",
+      "itemIds": [
+        "FrcvZIQyXn",
+        "NhvEq0bF4v",
+        "w14n-Wns75",
+        "K8W7on49oP",
+        "rmtHPBGAMD",
+        "WticGcsPKF",
+        "qRKlJcoU8e"
+      ]
+    },
+    {
+      "groupId": "z1NrEYfoY-",
+      "itemIds": [
+        "40OdzNS2rB",
+        "wKAZInJukA",
+        "A62olP_OCB",
+        "gvLkSLUF9Y",
+        "rZz7ioXPTa"
+      ]
+    },
+    {
+      "groupId": "BCa890LvIO",
+      "itemIds": [
+        "yeqBMA6p34",
+        "vvnge5MYE0"
+      ]
+    }
+  ],
+  "style": {
+    "fontFamily": "Carlito",
+    "fontSizePt": 9.5,
+    "marginIn": 0.6,
+    "lineHeight": 1.22,
+    "pageSize": "Letter"
+  }
+}
